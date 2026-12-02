@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "渡口招投标采购机会雷达"
+display_name_en: "Ferry Crossing Tender & Procurement Opportunity Radar"
+short_description: "发现渡口设施建设、渡船购置租赁与渡运服务机会"
+description: "查询渡口码头建设改造、渡船购置租赁修理、渡运服务及渡口安全信息化公告；默认全国近30天第1页，分析最多5页样本。"
+default_prompt: "使用 $ferry-crossing-procurement-opportunity-radar 查找渡口招投标采购机会，按公告原文核验渡口类型、标的类型、金额口径与关键时间。"
+examples_zh:
+  - "查全国近30天渡口码头与渡运服务招投标采购公告，先看第1页。"
+  - "查长江沿线渡口改造、渡船购置租赁和渡运服务项目，区分设施、船舶与服务。"
+  - "分析近6个月渡口公告的地区、标的类型和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide ferry terminal and ferry service tender notices from the past 30 days, starting with page one."
+  - "Find ferry terminal renovation, ferry vessel purchase/charter and ferry service projects along the Yangtze, separating facilities, vessels and services."
+  - "Analyze the regional, subject-type and procurement-stage distribution of ferry notices over six months, stating the sample scope."
+interface:
+  display_name: "渡口招投标采购机会雷达"
+  short_description: "发现渡口设施建设、渡船购置租赁与渡运服务机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $ferry-crossing-procurement-opportunity-radar 查找渡口招投标采购机会。"
